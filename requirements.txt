@@ -1,0 +1,78 @@
+
+# OpenAI
+openai
+
+# Google Gemini
+google-genai
+
+# xAI Grok
+xai-sdk
+
+# Anthropic Claude
+anthropic
+
+# Groq
+groq
+
+# Mistral AI
+mistralai
+
+# Cohere
+cohere
+
+# Together AI
+together
+
+# Hugging Face
+huggingface-hub
+transformers
+
+# Ollama
+ollama
+
+# AWS Bedrock
+boto3
+
+# Utilities
+python-dotenv
+requests
+pydantic
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-classic
+
+# LangChain Provider Integrations
+langchain-openai
+langchain-google-genai
+langchain-anthropic
+langchain-groq
+langchain-mistralai
+langchain-cohere
+langchain-huggingface
+langchain-ollama
+
+# LangGraph (AI Agents and Workflows)
+langgraph
+langgraph-checkpoint
+
+# Vector Databases
+chromadb
+faiss-cpu
+
+# Document Loaders
+pypdf
+unstructured
+
+# Embeddings and Utilities
+sentence-transformers
+tiktoken
+beautifulsoup4
+wikipedia
+duckduckgo-search
+
+# Environment Variables
+python-dotenv
+langchain_huggingface
