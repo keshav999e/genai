@@ -1,0 +1,6 @@
+CineSage wants to build an Al-powered tool that:
+1. Takes a raw paragraph about a movie
+2. Extracts important structured information
+3. Generates a clean summary
+4. Returns it in JSON format
+5. Stores it in their database
